@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Culinary Editorial | Food Delivery &amp; Dining</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#ffecee",
+                        "surface-bright": "#fff4f4",
+                        "on-primary-fixed": "#000000",
+                        "surface": "#fff4f4",
+                        "outline": "#a06773",
+                        "surface-container-high": "#ffd9df",
+                        "on-primary-fixed-variant": "#60000f",
+                        "on-error-container": "#520c00",
+                        "primary-fixed": "#ff7576",
+                        "surface-dim": "#ffc6d0",
+                        "on-tertiary": "#faefff",
+                        "secondary-fixed": "#ffc2cd",
+                        "on-secondary-fixed-variant": "#902b4a",
+                        "surface-variant": "#ffd1d9",
+                        "primary": "#b6112a",
+                        "error-dim": "#b92902",
+                        "on-error": "#ffefec",
+                        "on-surface": "#4c212c",
+                        "tertiary": "#7144aa",
+                        "on-secondary-container": "#842141",
+                        "secondary-container": "#ffc2cd",
+                        "inverse-surface": "#24020c",
+                        "on-secondary-fixed": "#6a0a2e",
+                        "surface-tint": "#b6112a",
+                        "primary-container": "#ff7576",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-dim": "#a30021",
+                        "on-secondary": "#ffeff0",
+                        "inverse-on-surface": "#ca8c98",
+                        "secondary-fixed-dim": "#ffadbe",
+                        "on-tertiary-fixed-variant": "#4d1c85",
+                        "tertiary-fixed-dim": "#bd8df9",
+                        "outline-variant": "#dc9ca8",
+                        "error-container": "#f95630",
+                        "on-background": "#4c212c",
+                        "surface-container": "#ffe1e5",
+                        "on-primary-container": "#4e000a",
+                        "secondary-dim": "#8f2a49",
+                        "on-surface-variant": "#814c58",
+                        "inverse-primary": "#ff525a",
+                        "surface-container-highest": "#ffd1d9",
+                        "on-tertiary-fixed": "#25004b",
+                        "on-tertiary-container": "#440f7c",
+                        "primary-fixed-dim": "#ff595f",
+                        "on-primary": "#ffefee",
+                        "tertiary-container": "#c99dff",
+                        "tertiary-fixed": "#c99dff",
+                        "error": "#b02500",
+                        "secondary": "#9e3654",
+                        "background": "#fff4f4",
+                        "tertiary-dim": "#65379d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-24 md:pb-0">
+<!-- TopNavBar (Large) -->
+<nav class="fixed top-0 w-full z-50 bg-white/60 dark:bg-stone-900/60 backdrop-blur-md shadow-[0_12px_32px_rgba(76,33,44,0.06)]">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto font-['Plus_Jakarta_Sans'] tracking-tight">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black text-red-700 dark:text-red-500 italic">The Culinary Editorial</span>
+<!-- Desktop Search/Location -->
+<div class="hidden md:flex items-center bg-surface-container-low rounded-xl px-4 py-2 w-[500px]">
+<div class="flex items-center gap-2 pr-4 border-r border-outline-variant/30">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<span class="text-sm font-medium">New Delhi, DL</span>
+</div>
+<div class="flex items-center gap-2 pl-4 flex-1">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full placeholder:text-on-surface-variant/60" placeholder="Search for 'Sushi'..." type="text"/>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8">
+<a class="text-red-700 dark:text-red-500 font-bold border-b-2 border-red-700" href="#">Delivery</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-600 transition-colors" href="#">Dining</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-red-600 transition-colors" href="#">Nightlife</a>
+</div>
+<div class="flex gap-4">
+<button class="active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 max-w-7xl mx-auto px-6">
+<!-- Hero Section: Bento Grid Categories -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Delivery Card -->
+<div class="group relative overflow-hidden h-[240px] rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close-up of a fresh pepperoni pizza with melting cheese and vibrant basil leaves, professional food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZZUfgd_RbZexksFglRdU3UeSiKrwXhvXk8p0rA1RzV-0L7l_7WaPHSyiUqJ-FReqbQ4UsrfMJH36vmhAFM1tKJbiH0Ps3jNGo_MY3XS9_LapuCWj0aBR93m2pNS0w5IySSWAjYaMMQYnr98AdWxErUpykn7_dx8bYmUYT_tPlk2BgUXEtJ8B0wvm9BPauvSBZOj4X4uLQ7kCdDbeB-MVwVth15DNPLbYumkMElwquSS9tyE_yfL_DBJH4WlfnnTZqns3epypjOV0"/>
+<div class="absolute bottom-0 left-0 p-6 z-20">
+<h2 class="text-2xl font-bold text-white mb-1">Order Online</h2>
+<p class="text-white/80 text-sm">Stay home and order to your doorstep</p>
+</div>
+</div>
+<!-- Dining Card -->
+<div class="group relative overflow-hidden h-[240px] rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elegant restaurant interior with warm lighting, set tables, and a sophisticated urban atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBldBGv7H84uol4U2yKgf3x4HL3v3YdEWvyJ5QxxC2ZcpAJwV-qGpdjVr1ec0KGWR8QofsTYSGt7XUb2RCqksnnhhWy0XWRQEZkYwTx9MS99om19QJ1ENc89lLQ2IG5Nd8l7LLSSNTNCYNM5-Z8ZvRXkOBd0LrFad4mJ-R2oLAKBwKUHf0yS6JTgRoq4iAhiAu3ekeN46tuJSYx2pv_KHN1cz2Nf9_9egg5dfSfwOkRL9EagYesO1UXJkYoa3VHnqIsr04qNinskIQ"/>
+<div class="absolute bottom-0 left-0 p-6 z-20">
+<h2 class="text-2xl font-bold text-white mb-1">Dining Out</h2>
+<p class="text-white/80 text-sm">View the city's favourite dining venues</p>
+</div>
+</div>
+<!-- Nightlife Card -->
+<div class="group relative overflow-hidden h-[240px] rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern neon-lit bar counter with artisanal cocktails and vibrant nightlife energy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTl8p8n3Z9wp_SSdvd6nOPj8kJKd0jdjARDHEF-mt4BPy-Xe5xNvKK_gYkzi8fDtmxCAX8oGx26_I0AWPuOKf_e_enkoi_lIhDVC0Z2-t6gHBfXUUl0lX-TCnz2dbZXqbUjK2IylBiV1NNe6VO1DJP1kOrZLF6n3swre6-4_QFo-ifFbxk2PJ3Kt_emSWJofUtQLNSiYMSGr_GIGEBLvDMAdzOcT0aqwJINPEsGBlqvXujKEXvwWVmllL_iksHx4pbIUmhfcdQrl0"/>
+<div class="absolute bottom-0 left-0 p-6 z-20">
+<h2 class="text-2xl font-bold text-white mb-1">Nightlife &amp; Clubs</h2>
+<p class="text-white/80 text-sm">Explore the city's top nightlife outlets</p>
+</div>
+</div>
+</section>
+<!-- Collections Section (Asymmetric Editorial Style) -->
+<section class="mb-16">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="text-4xl font-extrabold tracking-tight mb-2">Collections</h2>
+<p class="text-on-surface-variant font-medium">Explore curated lists of top restaurants, cafes, and bars</p>
+</div>
+<a class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                    All collections <span class="material-symbols-outlined text-sm" data-icon="arrow_forward_ios">arrow_forward_ios</span>
+</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Collection Item 1 -->
+<div class="relative h-[320px] rounded-xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A diverse spread of healthy mediterranean food including hummus, olives, and fresh vegetables on a rustic table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYbVHCZKJalsZTOH_XstWs1GiGbxfzKVllOPV57fZu2sghP-MMLkK7ekYF3rl70OLa1FrT3rLIoVz0vVV8gh-f81d0u5cUT0M-qXtjUXdm5kgRzO3ij_NSOHKTsWNundA7j1t5o9mdXbMUHswuIRpgyVENYjo1i02gjh05i9_m-DhMJiMafcfswMcWEaEDY__lXiLd4db6lC6wTarBkjzGBur9RWxVy_wSQ_ievBef_wJknt4YvpEQT3bYISSIMk0TWR7zNX3f-x0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-4 text-white">
+<p class="text-xs uppercase tracking-widest font-bold text-primary-container mb-1">12 Places</p>
+<h3 class="font-bold text-lg leading-tight">Authentic Korean Delights</h3>
+</div>
+</div>
+<!-- Collection Item 2 -->
+<div class="relative h-[320px] rounded-xl overflow-hidden group mt-8">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A gourmet wood-fired pizza with burrata and basil being served in a trendy industrial-style loft" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQc7A922aPCSxS5K_dKt8bSigGFl0hqbfZ6rYM41HZn7RGPqPKtqyKWp_aN1lUbjbcacWIhmzCsZ7iPqADSzNLhZDL3D01pv-0vjScMlhNlZi50igvNugPkJjlyHUyCn_tGckVnzmLenDK9KfAigKuCCBEXy9jaoSxkPQi4ayki0VdcN-LpILb2Ll-BP1_9f3FIa_w2DVPTTNYj6968b7bLXH4ecvBc6Q77H-m7AltlN8ASKH34BJCqtcoblSMQ-WO83JVK4Xx6jo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-4 text-white">
+<p class="text-xs uppercase tracking-widest font-bold text-primary-container mb-1">08 Places</p>
+<h3 class="font-bold text-lg leading-tight">Artisanal Pizzas</h3>
+</div>
+</div>
+<!-- Collection Item 3 -->
+<div class="relative h-[320px] rounded-xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Cozy boutique cafe interior with plants, hanging lights and people enjoying coffee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyTO_Pk9SKYBTheY1LOgq79m7UT4bCaNZUiuhSVy_bFpuia8UUMbV5UOxGDI8MmDTd3zN3rDKlD3haaGP69N3ebNCubyX9ZW-ae_38jGBnlxevt5pLdV8VvoucqEsNMbOhZHDdwk0rY1YjG-WEexxY3yHXleP1FQza3e-SsvEDKhrQSnbL6isKMqSGJiAFZ7eFFKDNSGiQQsPEBXtzXiCA_O5XNR5xwmb395MsNRhC5XEXAAKHb8_9XErsx6Mi35s4EXijBbc_N0c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-4 text-white">
+<p class="text-xs uppercase tracking-widest font-bold text-primary-container mb-1">15 Places</p>
+<h3 class="font-bold text-lg leading-tight">Insta-worthy Cafes</h3>
+</div>
+</div>
+<!-- Collection Item 4 -->
+<div class="relative h-[320px] rounded-xl overflow-hidden group mt-8">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Sizzling street food stall at night with steam rising and vibrant city lights in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzPUe2JIJvNDEC4ATHX7MPzF_pKcgrt4ZYD0zkw4r_qBrdHiDua1ExvJ9QPh9m6KcdG7dKOLn47iIKsn-uwxonPCAwq8HLGG8VoZ9KBqcz3YMhH29j2ohOyuleTUm1Xz5pWevrw5bIw_NK9_rKouBjjGkZLN-3ux_J7Bi_CJirQXkqUn97_IG5hoXYBgc_AVGICeJvDq7KeALjCw6l-Ll7_lFDXxVmxZ4qTov5i8QnUKL3jLv22vK-2IYW-MLIgKKF4bsKKx2AyxI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-4 text-white">
+<p class="text-xs uppercase tracking-widest font-bold text-primary-container mb-1">20 Places</p>
+<h3 class="font-bold text-lg leading-tight">Late Night Street Food</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Top Rated Restaurants Section (Tonal Layering Cards) -->
+<section class="mb-24 bg-surface-container-low -mx-6 px-6 py-16">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-3xl font-extrabold mb-10">Top Rated Near You</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Restaurant Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_12px_32px_rgba(76,33,44,0.04)] hover:shadow-[0_12px_48px_rgba(76,33,44,0.08)] transition-all">
+<div class="relative h-56">
+<img class="w-full h-full object-cover" data-alt="Interior of a luxury sushi restaurant with minimalist design and dramatic spot lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl-uHMlzbv-kbT87F5IOOu10jkp8UxIUlfYgaPusr_oLGrBWBPSTdbRWsFkvMHNsS_G9W-7pJcGisISx-isxp_SHBUIwZmTOC_mmbbPWcrWF0RcJDw2Zv7Cccg1IAuAOwuB6ZgRS7Md6EsiLTaBsd3I92qgp9D8hYYPKIiSyS30AGyq2GseHM50PjYr7SqEsSh2XxHh8-nSkE3kOB0Agg6TdIWuvgCniByHG_MXwRNFKmTjPlShT73qSyHmqrg1ZIC6AyITmjUQIA"/>
+<div class="absolute top-4 left-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Promoted</div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold font-headline">The Gilded Fork</h3>
+<div class="bg-tertiary-container text-on-tertiary-container px-2 py-1 rounded-lg flex items-center gap-1 font-bold">
+                                    4.8 <span class="material-symbols-outlined text-[14px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant mb-4">
+<span class="text-sm font-medium">French, Continental</span>
+<span class="text-sm font-medium">₹2,500 for two</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="timer">timer</span>
+<span class="text-sm font-bold">35-40 min</span>
+</div>
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-full hover:bg-primary-dim transition-colors text-sm">Add</button>
+</div>
+</div>
+</div>
+<!-- Restaurant Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_12px_32px_rgba(76,33,44,0.04)] hover:shadow-[0_12px_48px_rgba(76,33,44,0.08)] transition-all">
+<div class="relative h-56">
+<img class="w-full h-full object-cover" data-alt="Exquisite platter of fresh nigiri sushi and sashimi presented on a dark slate board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBAFccvSdDCsdruvYvpvAcDK2iZHW6DcgzcEaiJZ6EptT5NNOmzQiGdpRgrNfaT2Mz0bgdnsj8e8Edl04iBwVwSGT92vYd3xdDTxqsxPcYD8sV4eUl2Ree8XUOLm2_ND8RowqLJQAnodMe55oZ0iO_Zoss4spDZahRdlr9ORa5qD52wzpHNnhWU7qcsUzLlWKnTqIeG58uqSCHh-XIn5_SODg-vIElQere0gQ4lt4dv9UWsLm0utIShjQ1_Y-z2bzayX6B0d7O-qg"/>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold font-headline">Yuzu Kitchen</h3>
+<div class="bg-tertiary-container text-on-tertiary-container px-2 py-1 rounded-lg flex items-center gap-1 font-bold">
+                                    4.5 <span class="material-symbols-outlined text-[14px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant mb-4">
+<span class="text-sm font-medium">Japanese, Asian</span>
+<span class="text-sm font-medium">₹1,800 for two</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="timer">timer</span>
+<span class="text-sm font-bold">20-25 min</span>
+</div>
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-full hover:bg-primary-dim transition-colors text-sm">Add</button>
+</div>
+</div>
+</div>
+<!-- Restaurant Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_12px_32px_rgba(76,33,44,0.04)] hover:shadow-[0_12px_48px_rgba(76,33,44,0.08)] transition-all">
+<div class="relative h-56">
+<img class="w-full h-full object-cover" data-alt="Neapolitan pizza being pulled from a traditional brick oven with visible embers and fire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_tFUTYnFkETF0Z7vasKrEPO069AEQrJzNU7My9qCHX7Mlk2CNB-gQZGzYOMq4Pwwdow8blam031C8IqH_r3jEENRyQ-Fd0S2eBArcZUn-7nOzFz91gI3JSRFOk94ElWP-JEQ0ziwnRcl7wOhWxVuK7_WiYBBRpXZON8DqeMOvqu45BfK3FbCsqFLsJh97gNAQXW2ZfzMIrcBwm7OhjRcfxY95RbK1xZrTl-Ejjb7dddNOFvEiFDR7oUJ7Ff_PB_BZHo0xef4_w-s"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-primary text-xs font-black px-3 py-1 rounded-full uppercase">50% OFF</div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold font-headline">Rustic Crust</h3>
+<div class="bg-tertiary-container text-on-tertiary-container px-2 py-1 rounded-lg flex items-center gap-1 font-bold">
+                                    4.2 <span class="material-symbols-outlined text-[14px]" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant mb-4">
+<span class="text-sm font-medium">Italian, Pizza</span>
+<span class="text-sm font-medium">₹1,200 for two</span>
+</div>
+<div class="pt-4 border-t border-outline-variant/10 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="timer">timer</span>
+<span class="text-sm font-bold">45-50 min</span>
+</div>
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-full hover:bg-primary-dim transition-colors text-sm">Add</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB for mobile - Only on appropriate context -->
+<button class="md:hidden fixed bottom-24 right-6 bg-primary text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center z-40 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="restaurant_menu">restaurant_menu</span>
+</button>
+<!-- BottomNavBar (Label + Icon) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white dark:bg-stone-900 shadow-[0_-8px_24px_rgba(76,33,44,0.04)] rounded-t-3xl font-['Inter'] text-[11px] font-semibold">
+<a class="flex flex-col items-center justify-center text-red-700 dark:text-red-500 scale-110 transition-all" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="delivery_dining" style="font-variation-settings: 'FILL' 1;">delivery_dining</span>
+<span>Delivery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-full p-1 transition-all" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="restaurant">restaurant</span>
+<span>Dining</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-full p-1 transition-all" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="confirmation_number">confirmation_number</span>
+<span>Live</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-full p-1 transition-all" href="#">
+<span class="material-symbols-outlined text-2xl mb-1" data-icon="payments">payments</span>
+<span>Money</span>
+</a>
+</nav>
+</body></html>
